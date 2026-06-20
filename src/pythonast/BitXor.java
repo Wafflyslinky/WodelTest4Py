@@ -1,0 +1,17 @@
+/**
+ */
+package pythonast;
+
+
+/**
+ * <!-- begin-user-doc -->
+ * A representation of the model object '<em><b>Bit Xor</b></em>'.
+ * <!-- end-user-doc -->
+ *
+ *
+ * @see pythonast.PythonastPackage#getBitXor()
+ * @model
+ * @generated
+ */
+public interface BitXor extends OperatorKind, NamedElement {
+} // BitXor

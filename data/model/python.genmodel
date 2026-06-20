@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<genmodel:GenModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore"
+    xmlns:genmodel="http://www.eclipse.org/emf/2002/GenModel" modelDirectory="/WodelTest4Py/src" modelPluginID="WodelTest4Py"
+    modelName="Python" rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container"
+    importerID="org.eclipse.emf.importer.ecore" complianceLevel="21.0" copyrightFields="false"
+    operationReflection="true" importOrganizing="true">
+  <foreignModel>python.ecore</foreignModel>
+  <genPackages prefix="Pythonast" disposableProviderFactory="true" loadInitialization="true"
+      literalsInterface="false" ecorePackage="python.ecore#/">
+    <genDataTypes ecoreDataType="python.ecore#//ConstantValue"/>
+    <genClasses image="false" ecoreClass="python.ecore#//AST">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//AST/lineno"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//AST/col_offset"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//AST/end_lineno"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//AST/end_col_offset"/>
+    </genClasses>
+    <genClasses image="false" ecoreClass="python.ecore#//NamedElement">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//NamedElement/name"/>
+    </genClasses>
+    <genClasses image="false" ecoreClass="python.ecore#//Mod"/>
+    <genClasses image="false" ecoreClass="python.ecore#//Stmt"/>
+    <genClasses image="false" ecoreClass="python.ecore#//ExpressionBase"/>
+    <genClasses image="false" ecoreClass="python.ecore#//ExprContext"/>
+    <genClasses image="false" ecoreClass="python.ecore#//BoolOpKind"/>
+    <genClasses image="false" ecoreClass="python.ecore#//OperatorKind"/>
+    <genClasses image="false" ecoreClass="python.ecore#//UnaryOpKind"/>
+    <genClasses image="false" ecoreClass="python.ecore#//CmpOpKind"/>
+    <genClasses image="false" ecoreClass="python.ecore#//ExcepthandlerBase"/>
+    <genClasses image="false" ecoreClass="python.ecore#//PatternBase"/>
+    <genClasses image="false" ecoreClass="python.ecore#//TypeParamBase"/>
+    <genClasses ecoreClass="python.ecore#//Module">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Module/body"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Module/type_ignores"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Interactive">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Interactive/body"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Expression">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Expression/body"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//FunctionType">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//FunctionType/argtypes"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//FunctionType/returns"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//FunctionDef">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//FunctionDef/args"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//FunctionDef/body"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//FunctionDef/decorator_list"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//FunctionDef/returns"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//FunctionDef/type_comment"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//FunctionDef/type_params"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//AsyncFunctionDef">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AsyncFunctionDef/args"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AsyncFunctionDef/body"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AsyncFunctionDef/decorator_list"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AsyncFunctionDef/returns"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//AsyncFunctionDef/type_comment"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AsyncFunctionDef/type_params"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//ClassDef">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//ClassDef/bases"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//ClassDef/keywords"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//ClassDef/body"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//ClassDef/decorator_list"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//ClassDef/type_params"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Return">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Return/value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Delete">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Delete/targets"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Assign">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Assign/targets"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Assign/value"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Assign/type_comment"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//TypeAlias">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//TypeAlias/nameExpr"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//TypeAlias/type_params"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//TypeAlias/value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//AugAssign">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AugAssign/target"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AugAssign/op"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AugAssign/value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//AnnAssign">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AnnAssign/target"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AnnAssign/annotation"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AnnAssign/value"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//AnnAssign/simple"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//For">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//For/target"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//For/iter"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//For/body"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//For/orelse"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//For/type_comment"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//AsyncFor">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AsyncFor/target"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AsyncFor/iter"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AsyncFor/body"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AsyncFor/orelse"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//AsyncFor/type_comment"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//While">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//While/test"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//While/body"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//While/orelse"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//If">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//If/test"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//If/body"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//If/orelse"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//With">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//With/items"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//With/body"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//With/type_comment"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//AsyncWith">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AsyncWith/items"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//AsyncWith/body"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//AsyncWith/type_comment"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Match">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Match/subject"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Match/cases"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Raise">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Raise/exc"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Raise/cause"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Try">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Try/body"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Try/handlers"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Try/orelse"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Try/finalbody"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//TryStar">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//TryStar/body"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//TryStar/handlers"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//TryStar/orelse"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//TryStar/finalbody"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Assert">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Assert/test"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Assert/msg"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Import">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Import/names"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//ImportFrom">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//ImportFrom/module"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//ImportFrom/names"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//ImportFrom/level"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Global">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Global/names"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Nonlocal">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Nonlocal/names"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Expr">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Expr/value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Pass"/>
+    <genClasses ecoreClass="python.ecore#//Break"/>
+    <genClasses ecoreClass="python.ecore#//Continue"/>
+    <genClasses ecoreClass="python.ecore#//BoolOp">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//BoolOp/op"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//BoolOp/values"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//NamedExpr">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//NamedExpr/target"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//NamedExpr/value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//BinOp">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//BinOp/left"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//BinOp/op"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//BinOp/right"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//UnaryOp">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//UnaryOp/op"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//UnaryOp/operand"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Lambda">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Lambda/args"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Lambda/body"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//IfExp">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//IfExp/test"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//IfExp/body"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//IfExp/orelse"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Dict">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Dict/keys"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Dict/values"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Set">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Set/elts"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//ListComp">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//ListComp/elt"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//ListComp/generators"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//SetComp">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//SetComp/elt"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//SetComp/generators"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//DictComp">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//DictComp/key"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//DictComp/value"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//DictComp/generators"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//GeneratorExp">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//GeneratorExp/elt"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//GeneratorExp/generators"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Await">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Await/value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Yield">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Yield/value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//YieldFrom">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//YieldFrom/value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Compare">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Compare/left"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Compare/ops"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Compare/comparators"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Call">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Call/func"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Call/args"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Call/keywords"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//FormattedValue">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//FormattedValue/value"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//FormattedValue/conversion"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//FormattedValue/format_spec"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Interpolation">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Interpolation/value"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Interpolation/str"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Interpolation/conversion"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Interpolation/format_spec"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//JoinedStr">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//JoinedStr/values"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//TemplateStr">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//TemplateStr/values"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Constant">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Constant/value"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Constant/kind"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Attribute">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Attribute/value"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Attribute/attr"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Attribute/ctx"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Subscript">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Subscript/value"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Subscript/slice"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Subscript/ctx"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Starred">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Starred/value"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Starred/ctx"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Name">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Name/id"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Name/ctx"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//List">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//List/elts"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//List/ctx"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Tuple">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Tuple/elts"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Tuple/ctx"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Slice">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Slice/lower"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Slice/upper"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Slice/step"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Load"/>
+    <genClasses ecoreClass="python.ecore#//Store"/>
+    <genClasses ecoreClass="python.ecore#//Del"/>
+    <genClasses ecoreClass="python.ecore#//And"/>
+    <genClasses ecoreClass="python.ecore#//Or"/>
+    <genClasses ecoreClass="python.ecore#//Add"/>
+    <genClasses ecoreClass="python.ecore#//Sub"/>
+    <genClasses ecoreClass="python.ecore#//Mult"/>
+    <genClasses ecoreClass="python.ecore#//MatMult"/>
+    <genClasses ecoreClass="python.ecore#//Div"/>
+    <genClasses ecoreClass="python.ecore#//ModOp"/>
+    <genClasses ecoreClass="python.ecore#//Pow"/>
+    <genClasses ecoreClass="python.ecore#//LShift"/>
+    <genClasses ecoreClass="python.ecore#//RShift"/>
+    <genClasses ecoreClass="python.ecore#//BitOr"/>
+    <genClasses ecoreClass="python.ecore#//BitXor"/>
+    <genClasses ecoreClass="python.ecore#//BitAnd"/>
+    <genClasses ecoreClass="python.ecore#//FloorDiv"/>
+    <genClasses ecoreClass="python.ecore#//Invert"/>
+    <genClasses ecoreClass="python.ecore#//Not"/>
+    <genClasses ecoreClass="python.ecore#//UAdd"/>
+    <genClasses ecoreClass="python.ecore#//USub"/>
+    <genClasses ecoreClass="python.ecore#//Eq"/>
+    <genClasses ecoreClass="python.ecore#//NotEq"/>
+    <genClasses ecoreClass="python.ecore#//Lt"/>
+    <genClasses ecoreClass="python.ecore#//LtE"/>
+    <genClasses ecoreClass="python.ecore#//Gt"/>
+    <genClasses ecoreClass="python.ecore#//GtE"/>
+    <genClasses ecoreClass="python.ecore#//Is"/>
+    <genClasses ecoreClass="python.ecore#//IsNot"/>
+    <genClasses ecoreClass="python.ecore#//In"/>
+    <genClasses ecoreClass="python.ecore#//NotIn"/>
+    <genClasses ecoreClass="python.ecore#//Comprehension">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Comprehension/target"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Comprehension/iter"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Comprehension/ifs"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Comprehension/is_async"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Excepthandler">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Excepthandler/type"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Excepthandler/alias"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Excepthandler/body"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Arguments">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Arguments/posonlyargs"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Arguments/args"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Arguments/vararg"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Arguments/kwonlyargs"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Arguments/kw_defaults"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Arguments/kwarg"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Arguments/defaults"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Arg">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Arg/arg"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Arg/annotation"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Arg/type_comment"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Keyword">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Keyword/arg"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//Keyword/value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//Alias">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Alias/nameText"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//Alias/asname"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//WithItem">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//WithItem/context_expr"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//WithItem/optional_vars"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//MatchCase">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//MatchCase/pattern"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//MatchCase/guard"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//MatchCase/body"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//MatchValue">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//MatchValue/value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//MatchSingleton">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//MatchSingleton/value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//MatchSequence">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//MatchSequence/patterns"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//MatchMapping">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//MatchMapping/keys"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//MatchMapping/patterns"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//MatchMapping/rest"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//MatchClass">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//MatchClass/cls"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//MatchClass/patterns"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//MatchClass/kwd_attrs"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//MatchClass/kwd_patterns"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//MatchStar"/>
+    <genClasses ecoreClass="python.ecore#//MatchAs">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//MatchAs/pattern"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//MatchOr">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//MatchOr/patterns"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//TypeVar">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//TypeVar/bound"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//TypeVar/default_value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//ParamSpec">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//ParamSpec/default_value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//TypeVarTuple">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference python.ecore#//TypeVarTuple/default_value"/>
+    </genClasses>
+    <genClasses ecoreClass="python.ecore#//TypeIgnore">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//TypeIgnore/linenoty"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute python.ecore#//TypeIgnore/tag"/>
+    </genClasses>
+  </genPackages>
+</genmodel:GenModel>

@@ -1,0 +1,5 @@
+data/model
+data/out
+WodelTest4Py.mutator
+Wodel-Test: Generation of a model-based software testing framework
+Wodel-Test: Generation of a model-based software testing framework

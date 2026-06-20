@@ -1,0 +1,317 @@
+<?xml version="1.0" encoding="ASCII"?>
+<mutatorenvironment:MutatorEnvironment xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mutatorenvironment="http://mutatorenvironment/1.0">
+  <definition xsi:type="mutatorenvironment:Program" metamodel="/WodelTest4Py/data/model/python.ecore" output="data/out/" exhaustive="true">
+    <source path="data/model/"/>
+  </definition>
+  <blocks name="aor_add">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Sub"/>
+      <types href="../model/python.ecore#//Div"/>
+      <types href="../model/python.ecore#//Mult"/>
+      <types href="../model/python.ecore#//ModOp"/>
+      <types href="../model/python.ecore#//Pow"/>
+      <types href="../model/python.ecore#//FloorDiv"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Add"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="aor_sub">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Add"/>
+      <types href="../model/python.ecore#//Div"/>
+      <types href="../model/python.ecore#//Mult"/>
+      <types href="../model/python.ecore#//ModOp"/>
+      <types href="../model/python.ecore#//Pow"/>
+      <types href="../model/python.ecore#//FloorDiv"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Sub"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="aor_div">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Add"/>
+      <types href="../model/python.ecore#//Sub"/>
+      <types href="../model/python.ecore#//Mult"/>
+      <types href="../model/python.ecore#//ModOp"/>
+      <types href="../model/python.ecore#//Pow"/>
+      <types href="../model/python.ecore#//FloorDiv"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Div"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="aor_mult">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Add"/>
+      <types href="../model/python.ecore#//Sub"/>
+      <types href="../model/python.ecore#//Div"/>
+      <types href="../model/python.ecore#//ModOp"/>
+      <types href="../model/python.ecore#//Pow"/>
+      <types href="../model/python.ecore#//FloorDiv"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Mult"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="aor_mod">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Add"/>
+      <types href="../model/python.ecore#//Sub"/>
+      <types href="../model/python.ecore#//Div"/>
+      <types href="../model/python.ecore#//Mult"/>
+      <types href="../model/python.ecore#//Pow"/>
+      <types href="../model/python.ecore#//FloorDiv"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//ModOp"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="aor_pow">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Add"/>
+      <types href="../model/python.ecore#//Sub"/>
+      <types href="../model/python.ecore#//Mult"/>
+      <types href="../model/python.ecore#//Div"/>
+      <types href="../model/python.ecore#//ModOp"/>
+      <types href="../model/python.ecore#//FloorDiv"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Pow"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="aor_floordiv">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Add"/>
+      <types href="../model/python.ecore#//Sub"/>
+      <types href="../model/python.ecore#//Mult"/>
+      <types href="../model/python.ecore#//Div"/>
+      <types href="../model/python.ecore#//ModOp"/>
+      <types href="../model/python.ecore#//Pow"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//FloorDiv"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="remove_else">
+    <commands xsi:type="mutatorenvironment:SelectObjectMutator" name="if">
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//If"/>
+        <expression>
+          <first xsi:type="mutatorenvironment:ReferenceEvaluation" operator="different">
+            <name href="../model/python.ecore#//If/orelse"/>
+            <value xsi:type="mutatorenvironment:NullTypeSelection"/>
+          </first>
+        </expression>
+      </object>
+    </commands>
+    <commands xsi:type="mutatorenvironment:RemoveObjectMutator">
+      <object xsi:type="mutatorenvironment:CompleteTypeSelection">
+        <type href="../model/python.ecore#//Stmt"/>
+      </object>
+      <container xsi:type="mutatorenvironment:SpecificObjectSelection" objSel="//@blocks.7/@commands.0">
+        <refType href="../model/python.ecore#//If/orelse"/>
+      </container>
+    </commands>
+  </blocks>
+  <blocks name="ror_lt">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//LtE"/>
+      <types href="../model/python.ecore#//Gt"/>
+      <types href="../model/python.ecore#//GtE"/>
+      <types href="../model/python.ecore#//Eq"/>
+      <types href="../model/python.ecore#//NotEq"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Lt"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="ror_lte">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Lt"/>
+      <types href="../model/python.ecore#//Gt"/>
+      <types href="../model/python.ecore#//GtE"/>
+      <types href="../model/python.ecore#//Eq"/>
+      <types href="../model/python.ecore#//NotEq"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//LtE"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="ror_gt">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//GtE"/>
+      <types href="../model/python.ecore#//Lt"/>
+      <types href="../model/python.ecore#//LtE"/>
+      <types href="../model/python.ecore#//Eq"/>
+      <types href="../model/python.ecore#//NotEq"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Gt"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="ror_gte">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Gt"/>
+      <types href="../model/python.ecore#//Lt"/>
+      <types href="../model/python.ecore#//LtE"/>
+      <types href="../model/python.ecore#//Eq"/>
+      <types href="../model/python.ecore#//NotEq"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//GtE"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="ror_eq">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//NotEq"/>
+      <types href="../model/python.ecore#//Lt"/>
+      <types href="../model/python.ecore#//Gt"/>
+      <types href="../model/python.ecore#//LtE"/>
+      <types href="../model/python.ecore#//GtE"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Eq"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="ror_noteq">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Eq"/>
+      <types href="../model/python.ecore#//Lt"/>
+      <types href="../model/python.ecore#//Gt"/>
+      <types href="../model/python.ecore#//LtE"/>
+      <types href="../model/python.ecore#//GtE"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//NotEq"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="lcr_and">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Or"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//And"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="lcr_or">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//And"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Or"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="uor_not">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//UAdd"/>
+      <types href="../model/python.ecore#//USub"/>
+      <types href="../model/python.ecore#//Invert"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Not"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="uor_uadd">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Not"/>
+      <types href="../model/python.ecore#//USub"/>
+      <types href="../model/python.ecore#//Invert"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//UAdd"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="uor_usub">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Not"/>
+      <types href="../model/python.ecore#//UAdd"/>
+      <types href="../model/python.ecore#//Invert"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//USub"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="uor_invert">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Not"/>
+      <types href="../model/python.ecore#//UAdd"/>
+      <types href="../model/python.ecore#//USub"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Invert"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="bwor_lshift">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//RShift"/>
+      <types href="../model/python.ecore#//BitOr"/>
+      <types href="../model/python.ecore#//BitXor"/>
+      <types href="../model/python.ecore#//BitAnd"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//LShift"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="bwor_rshift">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//LShift"/>
+      <types href="../model/python.ecore#//BitOr"/>
+      <types href="../model/python.ecore#//BitXor"/>
+      <types href="../model/python.ecore#//BitAnd"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//RShift"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="bwor_bitor">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//LShift"/>
+      <types href="../model/python.ecore#//RShift"/>
+      <types href="../model/python.ecore#//BitXor"/>
+      <types href="../model/python.ecore#//BitAnd"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//BitOr"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="bwor_bitxor">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//LShift"/>
+      <types href="../model/python.ecore#//RShift"/>
+      <types href="../model/python.ecore#//BitOr"/>
+      <types href="../model/python.ecore#//BitAnd"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//BitXor"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="bwor_bitand">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//LShift"/>
+      <types href="../model/python.ecore#//RShift"/>
+      <types href="../model/python.ecore#//BitOr"/>
+      <types href="../model/python.ecore#//BitXor"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//BitAnd"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="bcr_break">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Continue"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Break"/>
+      </object>
+    </commands>
+  </blocks>
+  <blocks name="bcr_continue">
+    <commands xsi:type="mutatorenvironment:RetypeObjectMutator">
+      <types href="../model/python.ecore#//Break"/>
+      <object xsi:type="mutatorenvironment:RandomTypeSelection">
+        <type href="../model/python.ecore#//Continue"/>
+      </object>
+    </commands>
+  </blocks>
+</mutatorenvironment:MutatorEnvironment>
